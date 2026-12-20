@@ -1,31 +1,28 @@
 # Modera
 
-Modera is a medical appointment scheduling demo with a Persian, right-to-left interface. It includes four role-specific web panels, two Bale bots, an n8n backend, and a PostgreSQL database.
+A bilingual medical scheduling demo for patients, doctors, reception and technical teams. English opens left to right by default. Choose **FA** for Persian and **EN** to switch back.
 
-## Get started
+[Download the complete project](https://github.com/AlirezaAmiriPro/modera/releases/download/v0.2.0/Modera-v0.2.0.zip) · [Watch the English walkthrough](Modera-English.mp4) · [English captions](Modera-English.srt) · [Architecture](Architecture.pdf)
 
-Download **Modera-v0.1.0.zip** from the [v0.1.0 release](https://github.com/AlirezaAmiriPro/modera/releases/tag/v0.1.0). The complete package contains the source code, architecture document, user guides, n8n workflow export, and PostgreSQL schema with sample data. See the [Persian setup guide](README-fa.txt) for installation details.
+## Explore the panels
 
-| Role | Standalone panel |
-| --- | --- |
-| Patient | [Patient.html](Patient.html) |
-| Physician | [Doctor.html](Doctor.html) |
-| Reception | [Reception.html](Reception.html) |
-| Technical team | [Technical.html](Technical.html) |
+Download an HTML file and open it locally for a visual preview. The full release includes the modular client, assets, n8n workflow, PostgreSQL schema, test fixtures and English documentation in HTML and PDF.
 
-## Run with a backend
+| Role | Preview | Guide |
+| --- | --- | --- |
+| Patient · Emma Brooks | [Patient.html](Patient.html) | [Patient guide](Modera-Patient-Guide.pdf) |
+| Doctor · Dr. Maya Chen | [Doctor.html](Doctor.html) | [Doctor guide](Modera-Doctor-Guide.pdf) |
+| Reception | [Reception.html](Reception.html) | [Reception guide](Modera-Reception-Guide.pdf) |
+| Technical team | [Technical.html](Technical.html) | [Technical guide](Modera-Technical-Guide.pdf) |
 
-1. Extract the release package and set up PostgreSQL and n8n as described in the setup guide.
-2. Configure the database, language model, and Bale credentials in n8n.
-3. Replace the placeholder webhook URL in `dist/app.js` with your n8n webhook URL and run `python build.py` from the project directory.
-4. Open the panel for the role you want to explore.
+## Connect the backend
 
-## Run the regression tests
+Extract the complete project from [Releases](https://github.com/AlirezaAmiriPro/modera/releases/tag/v0.2.0). Follow the [development guide](Development.md) to configure PostgreSQL and n8n, bind model and bot credentials, and rebuild the standalone files. Live booking and messaging require a configured test backend.
 
-From the extracted project directory, run:
+From the extracted project directory, run the local regression suite with Node.js.
 
 ```sh
 node backend/flow/test.cjs
 ```
 
-The demo uses synthetic patient data and preselected demo accounts.
+All names and health records are fictional. Account switching is for demonstration only. Use an isolated environment and synthetic data.

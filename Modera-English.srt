@@ -1,0 +1,43 @@
+1
+00:00:00,417 --> 00:00:05,667
+Meet Modera. One shared calendar for patients and their care teams.
+
+2
+00:00:06,250 --> 00:00:11,500
+Start with a specialty. Compare doctors, check their profiles, and save your favorites.
+
+3
+00:00:12,083 --> 00:00:17,292
+Already know when you can come in? Pick a day and time to see which doctors are available.
+
+4
+00:00:17,875 --> 00:00:23,042
+Or tell the assistant what works for you. It offers an open slot and waits for your answer.
+
+5
+00:00:23,625 --> 00:00:29,417
+Check your details before you confirm. You can review your visit notes and manage your appointments here.
+
+6
+00:00:30,000 --> 00:00:35,250
+Doctors can see upcoming visits in order, with the reason for each visit and the patient’s history.
+
+7
+00:00:35,833 --> 00:00:41,000
+When plans change, doctors can close an open slot, or make it available again.
+
+8
+00:00:41,583 --> 00:00:46,667
+Reception staff can review simulated notifications and mark each follow-up as complete.
+
+9
+00:00:47,250 --> 00:00:53,667
+The technical team can check response times, investigate errors, and track model usage and cost.
+
+10
+00:00:54,250 --> 00:01:00,333
+The web panels and both messaging bots use the same calendar, through one workflow.
+
+11
+00:01:00,917 --> 00:01:05,167
+Explore the demo and read the full guides on GitHub.
